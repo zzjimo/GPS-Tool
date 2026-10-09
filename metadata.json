@@ -1,0 +1,6 @@
+{
+  "name": "GPS 工具",
+  "description": "Real-time GPS status monitor with C/N0 satellite tracking and built-in TCP server for live telemetry streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Telemetry Waves (Within 66dp safe zone: bounds approx 24 to 84) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 34,42 A 28,28 0 0,1 74,42" />
+
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0EA5E9"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 40,49 A 18,18 0 0,1 68,49" />
+
+    <!-- Satellite Body -->
+    <!-- Solar Panel Left -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 28,52 L 40,52 L 40,62 L 28,62 Z" />
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M 33.5,52 L 34.5,52 L 34.5,62 L 33.5,62 Z" />
+
+    <!-- Connecting Rod Left -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M 40,56 L 46,56 L 46,58 L 40,58 Z" />
+
+    <!-- Central Satellite Bus / Server Module -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M 46,50 L 62,50 A 3,3 0 0,1 65,53 L 65,65 A 3,3 0 0,1 62,68 L 46,68 A 3,3 0 0,1 43,65 L 43,53 A 3,3 0 0,1 46,50 Z" />
+
+    <!-- Connecting Rod Right -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M 62,56 L 68,56 L 68,58 L 62,58 Z" />
+
+    <!-- Solar Panel Right -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M 68,52 L 80,52 L 80,62 L 68,62 Z" />
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M 73.5,52 L 74.5,52 L 74.5,62 L 73.5,62 Z" />
+
+    <!-- Telemetry Dish / Transmitter on bottom of satellite -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M 54,68 L 50,75 L 58,75 Z" />
+    <!-- Downlink Pulse Beam -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#10B981"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M 49,79 L 59,79" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#34D399"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M 52,83 L 56,83" />
+
+    <!-- Server Activity LED on Satellite body -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M 48,55 A 1.8,1.8 0 1,0 48,58.6 A 1.8,1.8 0 1,0 48,55 Z" />
+    <path
+        android:fillColor="#0EA5E9"
+        android:pathData="M 53,55 A 1.8,1.8 0 1,0 53,58.6 A 1.8,1.8 0 1,0 53,55 Z" />
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M 58,55 A 1.8,1.8 0 1,0 58,58.6 A 1.8,1.8 0 1,0 58,55 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M 47,62 L 61,62 L 61,64 L 47,64 Z" />
+</vector>
